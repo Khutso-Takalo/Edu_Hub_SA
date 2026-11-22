@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-08T02:50:32.811Z",
+  "generatedAt": "2026-11-22T03:38:16.967Z",
   "sourceCount": 5,
-  "outputCount": 9,
+  "outputCount": 8,
   "fallbackCount": 3,
   "mergeIntoSeed": true,
   "seedPath": "src/data/seed/bursaries.json",
@@ -14,7 +14,7 @@
     },
     {
       "source": "https://www.sasol.com",
-      "generatedRows": 2,
+      "generatedRows": 1,
       "fallbackRows": 0
     },
     {

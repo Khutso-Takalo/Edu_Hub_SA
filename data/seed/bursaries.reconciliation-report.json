@@ -1,7 +1,36 @@
 {
-  "generatedAt": "2026-11-08T02:51:45.249Z",
+  "generatedAt": "2026-11-22T03:39:30.302Z",
   "totalRecords": 27,
-  "conflictCount": 0,
+  "conflictCount": 1,
   "apply": true,
-  "conflicts": []
+  "conflicts": [
+    {
+      "key": "sasol|sasol: graduates",
+      "ids": [
+        "scraped-sasol-ff27906215",
+        "scraped-sasol-7daa2989be"
+      ],
+      "sourceIds": [
+        "scraped"
+      ],
+      "conflictFields": [
+        "deadline",
+        "link"
+      ],
+      "sample": [
+        {
+          "id": "scraped-sasol-ff27906215",
+          "deadline": "2027-02-05",
+          "amount": "See source",
+          "link": "https://www.sasol.com/careers/graduates"
+        },
+        {
+          "id": "scraped-sasol-7daa2989be",
+          "deadline": "2027-01-22",
+          "amount": "See source",
+          "link": "https://www.sasol.com/index.php/careers/graduates"
+        }
+      ]
+    }
+  ]
 }
