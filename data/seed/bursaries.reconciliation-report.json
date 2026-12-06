@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-22T03:39:30.302Z",
+  "generatedAt": "2026-12-06T04:25:49.378Z",
   "totalRecords": 27,
   "conflictCount": 1,
   "apply": true,
@@ -20,7 +20,7 @@
       "sample": [
         {
           "id": "scraped-sasol-ff27906215",
-          "deadline": "2027-02-05",
+          "deadline": "2027-02-19",
           "amount": "See source",
           "link": "https://www.sasol.com/careers/graduates"
         },

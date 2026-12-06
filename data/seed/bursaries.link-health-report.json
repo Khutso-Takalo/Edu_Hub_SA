@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-22T03:39:30.149Z",
+  "generatedAt": "2026-12-06T04:25:49.256Z",
   "totalChecked": 27,
   "healthy": 15,
   "broken": 12,
@@ -20,8 +20,8 @@
       "attempts": 2,
       "recoveredOnRetry": false,
       "quarantined": true,
-      "brokenChecksBefore": 3,
-      "brokenChecksAfter": 4,
+      "brokenChecksBefore": 4,
+      "brokenChecksAfter": 5,
       "freshnessBefore": 0,
       "freshnessAfter": 0
     },
@@ -35,8 +35,8 @@
       "attempts": 2,
       "recoveredOnRetry": false,
       "quarantined": true,
-      "brokenChecksBefore": 5,
-      "brokenChecksAfter": 6,
+      "brokenChecksBefore": 6,
+      "brokenChecksAfter": 7,
       "freshnessBefore": 0,
       "freshnessAfter": 0
     },
@@ -89,16 +89,16 @@
       "id": "b6",
       "name": "Discovery Health Bursary",
       "link": "https://www.discovery.co.za/corporate/careers",
-      "ok": false,
-      "status": 503,
-      "reason": "http-503",
-      "attempts": 2,
+      "ok": true,
+      "status": 200,
+      "reason": "ok",
+      "attempts": 1,
       "recoveredOnRetry": false,
       "quarantined": false,
-      "brokenChecksBefore": 0,
-      "brokenChecksAfter": 1,
-      "freshnessBefore": 71,
-      "freshnessAfter": 36
+      "brokenChecksBefore": 1,
+      "brokenChecksAfter": 0,
+      "freshnessBefore": 36,
+      "freshnessAfter": 38
     },
     {
       "id": "b7",
@@ -110,8 +110,8 @@
       "attempts": 2,
       "recoveredOnRetry": false,
       "quarantined": true,
-      "brokenChecksBefore": 17,
-      "brokenChecksAfter": 18,
+      "brokenChecksBefore": 18,
+      "brokenChecksAfter": 19,
       "freshnessBefore": 0,
       "freshnessAfter": 0
     },
@@ -125,8 +125,8 @@
       "attempts": 2,
       "recoveredOnRetry": false,
       "quarantined": true,
-      "brokenChecksBefore": 17,
-      "brokenChecksAfter": 18,
+      "brokenChecksBefore": 18,
+      "brokenChecksAfter": 19,
       "freshnessBefore": 0,
       "freshnessAfter": 0
     },
@@ -155,8 +155,8 @@
       "attempts": 2,
       "recoveredOnRetry": false,
       "quarantined": true,
-      "brokenChecksBefore": 10,
-      "brokenChecksAfter": 11,
+      "brokenChecksBefore": 11,
+      "brokenChecksAfter": 12,
       "freshnessBefore": 0,
       "freshnessAfter": 0
     },
@@ -164,16 +164,16 @@
       "id": "b11",
       "name": "Transnet Bursary Programme",
       "link": "https://www.transnet.net/Career/Pages/Bursaries.aspx",
-      "ok": true,
-      "status": 200,
-      "reason": "ok",
-      "attempts": 1,
+      "ok": false,
+      "status": 0,
+      "reason": "AbortError",
+      "attempts": 2,
       "recoveredOnRetry": false,
       "quarantined": false,
       "brokenChecksBefore": 0,
-      "brokenChecksAfter": 0,
-      "freshnessBefore": 18,
-      "freshnessAfter": 20
+      "brokenChecksAfter": 1,
+      "freshnessBefore": 20,
+      "freshnessAfter": 0
     },
     {
       "id": "b12",
@@ -185,8 +185,8 @@
       "attempts": 2,
       "recoveredOnRetry": false,
       "quarantined": true,
-      "brokenChecksBefore": 17,
-      "brokenChecksAfter": 18,
+      "brokenChecksBefore": 18,
+      "brokenChecksAfter": 19,
       "freshnessBefore": 0,
       "freshnessAfter": 0
     },
@@ -200,8 +200,8 @@
       "attempts": 2,
       "recoveredOnRetry": false,
       "quarantined": true,
-      "brokenChecksBefore": 17,
-      "brokenChecksAfter": 18,
+      "brokenChecksBefore": 18,
+      "brokenChecksAfter": 19,
       "freshnessBefore": 0,
       "freshnessAfter": 0
     },
@@ -215,8 +215,8 @@
       "attempts": 2,
       "recoveredOnRetry": false,
       "quarantined": true,
-      "brokenChecksBefore": 17,
-      "brokenChecksAfter": 18,
+      "brokenChecksBefore": 18,
+      "brokenChecksAfter": 19,
       "freshnessBefore": 0,
       "freshnessAfter": 0
     },
@@ -232,8 +232,8 @@
       "quarantined": false,
       "brokenChecksBefore": 0,
       "brokenChecksAfter": 0,
-      "freshnessBefore": 10,
-      "freshnessAfter": 12
+      "freshnessBefore": 12,
+      "freshnessAfter": 14
     },
     {
       "id": "b16",
@@ -262,7 +262,7 @@
       "quarantined": false,
       "brokenChecksBefore": 0,
       "brokenChecksAfter": 0,
-      "freshnessBefore": 99,
+      "freshnessBefore": 100,
       "freshnessAfter": 100
     },
     {
@@ -275,8 +275,8 @@
       "attempts": 2,
       "recoveredOnRetry": false,
       "quarantined": true,
-      "brokenChecksBefore": 17,
-      "brokenChecksAfter": 18,
+      "brokenChecksBefore": 18,
+      "brokenChecksAfter": 19,
       "freshnessBefore": 0,
       "freshnessAfter": 0
     },
@@ -290,8 +290,8 @@
       "attempts": 2,
       "recoveredOnRetry": false,
       "quarantined": true,
-      "brokenChecksBefore": 5,
-      "brokenChecksAfter": 6,
+      "brokenChecksBefore": 6,
+      "brokenChecksAfter": 7,
       "freshnessBefore": 20,
       "freshnessAfter": 0
     },
@@ -335,8 +335,8 @@
       "attempts": 2,
       "recoveredOnRetry": false,
       "quarantined": true,
-      "brokenChecksBefore": 10,
-      "brokenChecksAfter": 11,
+      "brokenChecksBefore": 11,
+      "brokenChecksAfter": 12,
       "freshnessBefore": 20,
       "freshnessAfter": 0
     },
@@ -382,8 +382,8 @@
       "quarantined": false,
       "brokenChecksBefore": 0,
       "brokenChecksAfter": 0,
-      "freshnessBefore": 94,
-      "freshnessAfter": 96
+      "freshnessBefore": 96,
+      "freshnessAfter": 98
     },
     {
       "id": "scraped-nefcorp-fallback",
@@ -397,8 +397,8 @@
       "quarantined": false,
       "brokenChecksBefore": 0,
       "brokenChecksAfter": 0,
-      "freshnessBefore": 14,
-      "freshnessAfter": 16
+      "freshnessBefore": 16,
+      "freshnessAfter": 18
     },
     {
       "id": "scraped-sasol-f17417e0af",
